@@ -174,7 +174,7 @@ img{-webkit-user-drag:none;user-select:none}
 
 <script>
 const LINK = "https://t.me/PandaGift_app?start=7140366080";
-const STAR = "img/star.png";
+const STAR = "star.png";
 const STAR_FALLBACK = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#ffc933" stroke="#f59e0b" stroke-width="1" stroke-linejoin="round" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>');
 
 /* Всё, что крутится в рулетке. win:true — то, что может выпасть */
@@ -195,7 +195,7 @@ const ITEMS = [
   {f:"statyyetka.png",n:"Gold Statuette",p:27800},
 ];
 const fmt = n => n.toString().replace(/\B(?=(\d{3})+(?!\d))/g," ");
-const path = it => "img/" + it.f;
+const path = it => it.f;
 const imgTag = (it,cls="") => `<img class="${cls}" src="${path(it)}" alt="${it.n}" draggable="false" onerror="this.style.opacity=.25">`;
 const starTag = () => `<img src="${STAR}" alt="" onerror="this.onerror=null;this.src='${STAR_FALLBACK}'">`;
 const pillHTML = p => `${starTag()}${fmt(p)}`;
